@@ -1,0 +1,8 @@
+import withMDX from '@next/mdx';
+
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  pageExtensions: ['js', 'jsx', 'md', 'mdx'],
+};
+
+export default withMDX()(nextConfig);

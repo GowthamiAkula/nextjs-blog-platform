@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>My Blog</title>
+    <link>http://localhost:3000</link>
+    <description>RSS feed for My Blog</description>
+    
+    <item>
+      <title>My First Blog Post</title>
+      <link>http://localhost:3000/posts/my-first-post</link>
+      <description>This is a short summary of my first blog post.</description>
+      <pubDate>Fri, 27 Oct 2023 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
